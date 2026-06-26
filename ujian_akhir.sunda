@@ -1,0 +1,17 @@
+# Program Ujian Akhir
+# Menguji coba fitur Kalkulator & Percabangan di SundaScript
+
+citak("--- PROGRAM HITUNG SEDERHANA ---")
+citak("Menghitung 100 + (10 * 5) = ")
+
+# Menguji fungsionalitas Constant Folding di kompilator
+hasil = 100 + 10 * 5
+citak(hasil)
+
+lamun (hasil > 100) {
+    citak("Leres, hasilna leuwih ti 100!")
+} mun_teu {
+    citak("Lepat, hasilna letik")
+}
+
+citak("--- BERES ---")
